@@ -1,0 +1,11 @@
+{
+  "account_id": "123456789012",
+  "region": "us-east-1",
+  "guardrails": {
+    "s3_public_access_block": "enabled",
+    "cloudtrail": "enabled",
+    "guardduty": "enabled",
+    "security_hub": "enabled"
+  },
+  "generated_utc": "2026-01-22T01:05:00Z"
+}
